@@ -1,0 +1,39 @@
+name: Verify public harvest site
+on:
+  push:
+    branches: [aradina-site]
+    paths: ['.github/workflows/public.yml']
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compare public assets and HTML to the tested version
+        run: |
+          python3 - <<'PY'
+          from urllib.request import urlopen
+          from pathlib import Path
+          import time
+          site='https://hashoum360.github.io/aradina/'
+          for path in [Path(p) for p in ['index.html','mark.svg','harvest.css','harvest.js']]+sorted(Path('assets').glob('*')):
+              url=site+('' if path.name=='index.html' else path.as_posix())
+              for attempt in range(12):
+                  try:
+                      with urlopen(url,timeout=12) as r:
+                          assert r.status==200 and r.read()==path.read_bytes(),url
+                      print('PASS',url)
+                      break
+                  except (OSError,AssertionError):
+                      if attempt==11: raise
+                      time.sleep(5)
+          PY
+      - name: Test the live quote flow, languages and mobile layout
+        run: |
+          python3 -m pip install -q playwright
+          python3 -m playwright install chromium
+          python3 test_site.py https://hashoum360.github.io/aradina/
