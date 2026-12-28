@@ -1,0 +1,38 @@
+{
+  "build": "311a9edd55f2d482",
+  "triangles": 119060,
+  "checks": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "stages": [
+        "catalog",
+        "detail",
+        "step",
+        "detail",
+        "step",
+        "cart"
+      ],
+      "draws": 203,
+      "hero": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "stages": [
+        "catalog",
+        "detail",
+        "step",
+        "detail",
+        "step",
+        "cart"
+      ],
+      "draws": 203,
+      "hero": true
+    }
+  ]
+}

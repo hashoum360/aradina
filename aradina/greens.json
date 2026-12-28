@@ -1,0 +1,21 @@
+{
+  "broccoli": {
+    "size": [
+      920,
+      805
+    ],
+    "yaw": 0.33,
+    "pitch": 0.37,
+    "distance": 4.12
+  },
+  "florets": {
+    "size": [
+      920,
+      805
+    ],
+    "yaw": 0.33,
+    "pitch": 0.37,
+    "distance": 4.12,
+    "progress": 1
+  }
+}

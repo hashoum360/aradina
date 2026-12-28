@@ -1,0 +1,33 @@
+[
+  {
+    "stage": "catalog",
+    "items": [
+      "strawberry",
+      "broccoli"
+    ]
+  },
+  {
+    "stage": "detail",
+    "click": "[data-add=strawberry]",
+    "wait": "#detail[open]"
+  },
+  {
+    "click": "#close"
+  },
+  {
+    "stage": "detail",
+    "click": "[data-add=broccoli]",
+    "wait": "#detail[open]"
+  },
+  {
+    "click": "[data-kg=\"1000\"]"
+  },
+  {
+    "stage": "cart",
+    "click": "#add [type=submit]",
+    "wait": "#lines img",
+    "items": [
+      "broccoli"
+    ]
+  }
+]
