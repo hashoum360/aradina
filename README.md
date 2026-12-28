@@ -1,5 +1,7 @@
 # أراضينا | Aradina
 
+[زيارة الموقع على GitHub Pages](https://hashoum360.github.io/aradina/)
+
 موقع تصدير الفراولة والبروكلي من مصر بالعربية والإنجليزية. افتح [index.html](index.html) محليًا بعد تنزيل الفرع، أو فك ضغط [نسخة الموقع المستقلة](deliverables/Aradina.zip) وافتح ملف index.html بداخلها.
 
 - [المصدر وتعليمات البناء](aradina/README.md) تشمل المحرّك ومجسمات C++ واختبارات المتصفح.
@@ -9,7 +11,7 @@
 
 ## Development
 
-Edit the files in `aradina/`. The root holds the ready-to-run static build. The branch workflow runs the native asset audit and Chromium tests, then refreshes the root and downloads on `aradina-site` only. No Pages deployment is configured by this workflow.
+Edit the files in `aradina/`. The root holds the ready-to-run static build. The branch workflow runs the native asset audit and Chromium tests, then refreshes the root and downloads on `aradina-site` only. GitHub Pages serves the independent static release on the `gh-pages` branch. Updating the source branch alone does not change the live site.
 
 The independent source archive is [Aradina-source.zip](deliverables/Aradina-source.zip). The original before/after study remains in [deliverables/review](deliverables/review). New motion checks run locally in CI. Mobile tests simulate a 390 px viewport.
 
