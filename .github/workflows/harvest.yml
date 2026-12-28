@@ -1,0 +1,67 @@
+name: Check Aradina harvest site
+on:
+  push:
+    branches: [aradina-site]
+    paths: ['index.html','harvest.*','mark.svg','originals/**','test_site.py','.github/workflows/harvest.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Package local fonts and high quality WebP assets
+        run: |
+          mkdir -p assets deliverables
+          npm install --no-save --no-audit --no-fund --ignore-scripts @fontsource-variable/cairo@5 @fontsource-variable/manrope@5 sharp@0.34.5
+          for font in cairo manrope; do
+            subset=latin
+            if [ "$font" = cairo ]; then subset=arabic; fi
+            source="node_modules/@fontsource-variable/$font"
+            cp "$source/files/$font-$subset-wght-normal.woff2" "assets/$font.woff2"
+            cp "$source/LICENSE" "assets/$font-license.txt"
+          done
+          node <<'JS'
+          const sharp=require('sharp');
+          (async()=>{
+            for(const key of ['hero','strawberry','broccoli']){
+              const dest=key==='hero'?'harvest':key;
+              const data=await sharp('originals/'+key+'.png').webp({quality:89,effort:5}).toFile('assets/'+dest+'.webp');
+              console.log(key,data.width,data.height,data.size);
+            }
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - name: Test the standalone site
+        run: |
+          python3 -m pip install -q playwright
+          python3 -m playwright install chromium
+          python3 test_site.py
+          zip -qr "$RUNNER_TEMP/Aradina.zip" index.html harvest.js harvest.css mark.svg assets
+          cp "$RUNNER_TEMP/Aradina.zip" deliverables/
+          unzip -tq deliverables/Aradina.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Aradina-release
+          path: |
+            assets/
+            deliverables/
+  package:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: Aradina-release
+      - name: Save the checked assets and previews on the source branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets deliverables
+          git diff --cached --quiet || git commit -m 'Save optimized crop imagery, local fonts and verified site previews'
+          git push origin HEAD:refs/heads/aradina-site

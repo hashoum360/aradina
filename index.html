@@ -2,57 +2,48 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أراضينا | تصدير الفراولة والبروكلي من مصر</title>
-<meta name="description" content="حدّد احتياجاتك من الفراولة والبروكلي المصري وجهّز طلب عرض سعر للتصدير مع أراضينا.">
-<meta name="theme-color" content="#123e2c">
-<link rel="icon" href="generated/strawberry.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="styles.css">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أراضينا | زراعة وتصنيع وتجميد المحاصيل المصرية</title>
+<meta name="description" content="أراضينا شركة مصرية لزراعة وتصنيع وتجميد وتصدير الفراولة والبروكلي. اختر مواصفات محصولك وجهز طلب عرض سعر للتصدير.">
+<meta name="theme-color" content="#063946">
+<meta property="og:title" content="أراضينا | Aradina • Egyptian Produce">
+<meta property="og:image" content="https://hashoum360.github.io/aradina/assets/harvest.webp">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="preload" href="assets/cairo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="harvest.css">
 </head>
 <body>
 <header id="top"><div class="wrap bar">
-<a class="brand" href="#top" aria-label="أراضينا Aradina"><svg width="48" height="48" viewBox="0 0 52 52" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><path d="M4 28a22 22 0 1 0 44 0c-7-1-13 1-19 4M4 28q20-2 34 15M6 35q12 0 23 14M29 38q8-4 17-3"/><path fill="currentColor" stroke="none" d="M25 24C9 25 6 14 6 8c12 0 19 6 19 16M27 24C25 10 35 2 48 2c0 12-8 22-21 22"/></svg><span>أراضينا<small>ARADINA</small></span></a>
-<nav><a href="#produce" data-en="Produce">المحاصيل</a><a href="#process" data-en="Export process">خطوات التصدير</a><a href="#faq" data-en="FAQs">أسئلة شائعة</a></nav>
-<div class="actions"><button id="language" type="button">EN</button><a class="button" href="#request"><span data-en="Get a quote">طلب عرض سعر</span><b id="count">0</b></a></div>
+<a class="brand" href="#top" aria-label="أراضينا Aradina"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" width="56" height="56" aria-hidden="true"><path fill="#8dc83b" d="M29 31C12 31 4 20 5 5c16 0 24 9 24 26Z"/><path fill="#007d72" d="M32 31C32 12 42 4 56 4c0 16-9 26-24 27Z"/><path fill="#00a7bf" d="M5 30q15 1 23 9 9-8 28-9c-3 14-12 24-26 27C16 53 9 45 5 30Z"/><path fill="#073d4d" d="M5 30q17 1 29 13l-6 13C16 53 7 42 5 30Z"/><path fill="none" stroke="white" stroke-width="2.8" d="M10 33q11 0 21 9 13-12 25-10M17 44q10 1 15 9 8-11 19-11"/></svg><span>أراضينا<small>ARADINA</small></span></a>
+<nav id="navigation"><a href="#top" data-en="Home">الرئيسية</a><a href="#process" data-en="What we do">مجالاتنا</a><a href="#produce" data-en="Products">منتجاتنا</a><a href="#faq" data-en="FAQs">الأسئلة الشائعة</a></nav>
+<div class="actions"><button id="language" type="button"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></svg><span id="langName">EN</span></button><a class="button" href="#request"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h3"/></svg><span data-en="Get a quote">طلب عرض سعر</span><b id="count" hidden>0</b></a><button id="menu" type="button" aria-label="القائمة" aria-controls="navigation" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div>
 </div></header>
 <main>
-<section class="wrap hero">
-<div class="intro">
-<div class="eyebrow"><i></i><span data-en="Agricultural exports · Egypt">صادرات زراعية · مصر</span></div>
-<h1><span data-en="From Egypt’s">من أرض مصر</span><br><em data-en="fields to you.">إلى أسواقكم.</em></h1>
-<p data-en="Egyptian strawberries and broccoli for importers and distributors. Choose your crop, specify the quantity and prepare your export inquiry.">فراولة وبروكلي مصري للمستوردين والموزعين. اختر محصولك وحدّد الكمية وجهّز طلب التصدير حسب احتياجات سوقك.</p>
-<div class="introButtons"><a class="button" href="#produce"><span data-en="Explore produce">استكشف المحاصيل</span><span aria-hidden="true">↓</span></a><a class="textLink" href="#request" data-en="Prepare an inquiry">جهّز طلبك</a></div>
-</div>
-<div id="showcase">
-<div class="ring"></div>
-<div class="sceneTag"><span id="index">01</span> / 02</div>
-<button id="reset" aria-label="إعادة زاوية العرض" title="إعادة زاوية العرض">↺</button>
-<img src="generated/hero.png" id="fallback" data-saql-view="hero" alt="فراولة مصرية">
-<canvas id="product" aria-keyshortcuts="ArrowLeft ArrowRight Space R" tabindex="0" hidden></canvas>
-<div class="sceneControls"><button id="reveal" type="button"></button><span id="dragHint"></span></div>
-</div>
-<div class="picker" role="group" aria-label="المحصول">
-<button data-pick="strawberry" aria-pressed="true"><img src="generated/strawberry.png" data-saql-view="strawberry" alt=""><span data-en="Strawberries">فراولة</span></button>
-<button data-pick="broccoli" aria-pressed="false"><img src="generated/broccoli.png" data-saql-view="broccoli" alt=""><span data-en="Broccoli">بروكلي</span></button>
-</div>
+<section class="hero">
+<img class="cover" src="assets/harvest.webp" fetchpriority="high" alt="">
+<div class="wrap"><div class="intro">
+<div class="eyebrow"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19c-3-6 0-13 8-13 4 0 6-1 8-3 1 17-9 19-16 16Zm-1 2 12-10"/></svg><span data-en="Egyptian agricultural exports">صادرات زراعية مصرية</span></div>
+<h1><span data-en="From Egypt’s fields">من مزارع مصر</span><br><em data-en="to the world">إلى أسواق العالم</em></h1>
+<p data-en="At Aradina we grow, process and freeze Egyptian strawberries and broccoli for importers, distributors and food manufacturers.">في أراضينا نزرع الفراولة والبروكلي ونصنّعهما ونجمّدهما لتلبية احتياجات المستوردين والموزعين ومصانع الأغذية.</p>
+<div class="introButtons"><a class="button accent" href="#produce"><span data-en="Explore products">اكتشف منتجاتنا</span><i class="arrow"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></i></a><a class="button outline" href="#request" data-en="Request a quote">اطلب عرض سعر</a></div>
+</div></div></section>
+<section class="wrap process" id="process" aria-label="مجالاتنا">
+<article><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-8M3 5q9 0 9 9Q3 14 3 5Zm9 6q0-9 9-9 0 9-9 9ZM2 21q10-5 20 0"/></svg></i><div><h2 data-en="Growing">الزراعة</h2><p data-en="Harvested in season">حصاد المحاصيل في موسمها</p></div></article>
+<article><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 3V9l6 4 1-10h4l1 18H3ZM6 17h1m4 0h1m4 0h1"/></svg></i><div><h2 data-en="Processing">التصنيع</h2><p data-en="Sorted and cut to order">فرز وتجهيز حسب المواصفات</p></div></article>
+<article><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20m-3-18 3 3 3-3M9 20l3-3 3 3M3 7l18 10M3 17 21 7M3 11l4-2-1-4m12 14-1-4 4-2M3 13l4 2-1 4M18 5l-1 4 4 2"/></svg></i><div><h2 data-en="Freezing">التجميد</h2><p data-en="Preserving taste and texture">حفظ النكهة والقوام</p></div></article>
+<article><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14l9-4 9 4-3 5q-3 0-6-2-3 2-6 2Zm3-1V7h12v6M10 7V3h4v4M2 21q5 1 10-1 5 2 10 1M12 10v5"/></svg></i><div><h2 data-en="Export">التصدير</h2><p data-en="Packing for shipment">تعبئة وتجهيز للشحن</p></div></article>
 </section>
 <section class="produce" id="produce"><div class="wrap">
-<div class="eyebrow"><i></i><span data-en="Product selection">اختيار المنتجات</span></div>
-<h2 data-en="Choose your shipment">اختر محاصيل شحنتك</h2>
-<div class="cards" id="cards"></div>
-<p class="note" data-en="3D models illustrate the crops. Actual grades, harvest dates, packing and availability are confirmed for each inquiry.">المجسمات لتوضيح شكل المحاصيل. تُحدَّد الدرجات ومواعيد الحصاد والتعبئة والتوافر لكل طلب على حدة.</p>
+<div class="eyebrow"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19c-3-6 0-13 8-13 4 0 6-1 8-3 1 17-9 19-16 16Zm-1 2 12-10"/></svg><span data-en="Our products">منتجاتنا</span></div>
+<h2 data-en="Fresh or frozen">محاصيل طازجة ومجمّدة</h2>
+<div class="cards" id="cards">
+<article class="card"><img src="assets/strawberry.webp" width="1536" height="1024" loading="lazy" alt=""><div><h3 data-en="Strawberries">الفراولة</h3><p id="strawberry-description" data-en="Whole or sliced fruit for juices, preserves and desserts. Choose your preferred size and packaging.">ثمار كاملة أو مقطّعة للعصائر والمربّى والحلويات. حدّد حجم الثمار وطريقة التعبئة المطلوبة.</p><button class="button" data-add="strawberry"><span data-en="Choose quantity">حدّد الكمية</span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></button></div></article>
+<article class="card"><img src="assets/broccoli.webp" width="1536" height="1024" loading="lazy" alt=""><div><h3 data-en="Broccoli">البروكلي</h3><p id="broccoli-description" data-en="Whole heads or individual florets for food processing and catering. Specify floret size and pack weight.">رؤوس كاملة أو زهرات منفصلة لمصانع الأغذية والمطابخ. حدّد مقاس الزهرات ووزن العبوة.</p><button class="button" data-add="broccoli"><span data-en="Choose quantity">حدّد الكمية</span><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></button></div></article>
+</div>
+<p class="note" data-en="Availability, grades, packing and pricing are confirmed for each inquiry. Images are illustrative.">نؤكد التوافر والدرجة والتعبئة والسعر لكل طلب على حدة. الصور توضيحية.</p>
 </div></section>
-<section id="process"><div class="wrap"><div class="eyebrow"><i></i><span data-en="Export planning">تخطيط التصدير</span></div>
-<h2 data-en="Before your shipment leaves Egypt">قبل الشحن من مصر</h2>
-<div class="steps">
-<article><b>01</b><h3 data-en="Product specification">مواصفات المحصول</h3><p data-en="List the grade, size, fresh or frozen format and quantity needed for each product.">حدّد الدرجة والحجم والكمية المطلوبة لكل محصول، وهل تفضّل الشحن طازجًا أم مجمّدًا.</p></article>
-<article><b>02</b><h3 data-en="Packing and labelling">التعبئة والبطاقات</h3><p data-en="Specify the net weight per carton, retail packs, label language and any required certificates.">اكتب الوزن الصافي للكرتونة، وحجم العبوات الداخلية ولغة الملصق وأي شهادات تشترطها سوقك.</p></article>
-<article><b>03</b><h3 data-en="Freight and arrival">الشحن والوصول</h3><p data-en="Provide your destination port and preferred arrival date. Confirm freight terms and cold-chain requirements before ordering.">حدّد الميناء وموعد الوصول المطلوب. راجع شروط الشحن ودرجة حرارة النقل قبل تأكيد الطلب.</p></article>
-</div></div></section>
 <section class="wrap orderLayout" id="request">
-<div><div class="eyebrow"><i></i><span data-en="Request for quotation">طلب تسعير</span></div>
+<div><div class="eyebrow"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h3"/></svg><span data-en="Request for quotation">طلب تسعير</span></div>
 <h2 data-en="Your export inquiry">طلب التصدير</h2>
 <p data-en="Prepare a brief for the sales team. You can copy it or save a file. Nothing is sent automatically.">جهّز ملخصًا لفريق المبيعات، وانسخه أو احفظه كملف. لن تُرسَل بياناتك تلقائيًا.</p>
 <a class="textLink" href="#produce" data-en="+ Add another product">+ أضف محصولًا</a>
@@ -81,12 +72,10 @@
 <details><summary data-en="Does the request confirm a shipment?">هل تجهيز الطلب يؤكد الشحنة؟</summary><p data-en="No. It is an inquiry. Availability, certificates, freight terms and the final quote require confirmation with the exporter.">لا، الطلب للاستفسار عن السعر. يلزم تأكيد التوافر والشهادات وشروط الشحن والسعر النهائي مع المصدّر.</p></details>
 </section>
 </main>
-<dialog id="detail"><button id="close" aria-label="إغلاق">×</button><div id="details"></div>
+<dialog id="detail" aria-labelledby="detail-name"><button id="close" aria-label="إغلاق">×</button><div id="details"></div>
 <form id="add"><label><span data-en="Requested format">الحالة المطلوبة</span><select id="mode"></select></label>
 <label><span data-en="Requested quantity (kg)">الكمية المطلوبة بالكيلوغرام</span><input type="number" id="amount" required min="1" max="10000000" step="1" inputmode="numeric"></label>
 <div class="qtyOptions"><button type="button" data-kg="500">500 kg</button><button type="button" data-kg="1000">1,000 kg</button><button type="button" data-kg="5000">5,000 kg</button></div><button class="button" type="submit" data-en="Add to inquiry">أضف للطلب</button></form></dialog>
-<footer><div class="wrap"><strong>أراضينا · ARADINA</strong><span data-en="Agricultural exports · Egypt">صادرات زراعية · مصر</span><a href="#top" data-en="Back to top ↑">أعلى الصفحة ↑</a></div></footer>
-<script src="engine/viewer.js"></script>
-<script src="aradina.js"></script>
-<script src="generated/scene.js" defer></script>
+<footer><div class="wrap"><strong>أراضينا · ARADINA</strong><span data-en="Agriculture, processing and freezing · Egypt">الزراعة والتصنيع والتجميد · مصر</span><a href="#top" data-en="Back to top ↑">أعلى الصفحة ↑</a></div></footer>
+<script src="harvest.js"></script>
 </body></html>
