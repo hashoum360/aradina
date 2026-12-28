@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أراضينا | تصدير الفراولة والبروكلي من مصر</title>
+<meta name="description" content="حدّد احتياجاتك من الفراولة والبروكلي المصري وجهّز طلب عرض سعر للتصدير مع أراضينا.">
+<meta name="theme-color" content="#123e2c">
+<link rel="icon" href="generated/strawberry.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="top"><div class="wrap bar">
+<a class="brand" href="#top" aria-label="أراضينا Aradina"><svg width="48" height="48" viewBox="0 0 52 52" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><path d="M4 28a22 22 0 1 0 44 0c-7-1-13 1-19 4M4 28q20-2 34 15M6 35q12 0 23 14M29 38q8-4 17-3"/><path fill="currentColor" stroke="none" d="M25 24C9 25 6 14 6 8c12 0 19 6 19 16M27 24C25 10 35 2 48 2c0 12-8 22-21 22"/></svg><span>أراضينا<small>ARADINA</small></span></a>
+<nav><a href="#produce" data-en="Produce">المحاصيل</a><a href="#process" data-en="Export process">خطوات التصدير</a><a href="#faq" data-en="FAQs">أسئلة شائعة</a></nav>
+<div class="actions"><button id="language" type="button">EN</button><a class="button" href="#request"><span data-en="Get a quote">طلب عرض سعر</span><b id="count">0</b></a></div>
+</div></header>
+<main>
+<section class="wrap hero">
+<div class="intro">
+<div class="eyebrow"><i></i><span data-en="Agricultural exports · Egypt">صادرات زراعية · مصر</span></div>
+<h1><span data-en="From Egypt’s">من أرض مصر</span><br><em data-en="fields to you.">إلى أسواقكم.</em></h1>
+<p data-en="Egyptian strawberries and broccoli for importers and distributors. Choose your crop, specify the quantity and prepare your export inquiry.">فراولة وبروكلي مصري للمستوردين والموزعين. اختر محصولك وحدّد الكمية وجهّز طلب التصدير حسب احتياجات سوقك.</p>
+<div class="introButtons"><a class="button" href="#produce"><span data-en="Explore produce">استكشف المحاصيل</span><span aria-hidden="true">↓</span></a><a class="textLink" href="#request" data-en="Prepare an inquiry">جهّز طلبك</a></div>
+</div>
+<div id="showcase">
+<div class="ring"></div>
+<div class="sceneTag"><span id="index">01</span> / 02</div>
+<button id="reset" aria-label="إعادة زاوية العرض" title="إعادة زاوية العرض">↺</button>
+<img src="generated/hero.png" id="fallback" data-saql-view="hero" alt="فراولة مصرية">
+<canvas id="product" aria-keyshortcuts="ArrowLeft ArrowRight Space R" tabindex="0" hidden></canvas>
+<div class="sceneControls"><button id="reveal" type="button"></button><span id="dragHint"></span></div>
+</div>
+<div class="picker" role="group" aria-label="المحصول">
+<button data-pick="strawberry" aria-pressed="true"><img src="generated/strawberry.png" data-saql-view="strawberry" alt=""><span data-en="Strawberries">فراولة</span></button>
+<button data-pick="broccoli" aria-pressed="false"><img src="generated/broccoli.png" data-saql-view="broccoli" alt=""><span data-en="Broccoli">بروكلي</span></button>
+</div>
+</section>
+<section class="produce" id="produce"><div class="wrap">
+<div class="eyebrow"><i></i><span data-en="Product selection">اختيار المنتجات</span></div>
+<h2 data-en="Choose your shipment">اختر محاصيل شحنتك</h2>
+<div class="cards" id="cards"></div>
+<p class="note" data-en="3D models illustrate the crops. Actual grades, harvest dates, packing and availability are confirmed for each inquiry.">المجسمات لتوضيح شكل المحاصيل. تُحدَّد الدرجات ومواعيد الحصاد والتعبئة والتوافر لكل طلب على حدة.</p>
+</div></section>
+<section id="process"><div class="wrap"><div class="eyebrow"><i></i><span data-en="Export planning">تخطيط التصدير</span></div>
+<h2 data-en="Before your shipment leaves Egypt">قبل الشحن من مصر</h2>
+<div class="steps">
+<article><b>01</b><h3 data-en="Product specification">مواصفات المحصول</h3><p data-en="List the grade, size, fresh or frozen format and quantity needed for each product.">حدّد الدرجة والحجم والكمية المطلوبة لكل محصول، وهل تفضّل الشحن طازجًا أم مجمّدًا.</p></article>
+<article><b>02</b><h3 data-en="Packing and labelling">التعبئة والبطاقات</h3><p data-en="Specify the net weight per carton, retail packs, label language and any required certificates.">اكتب الوزن الصافي للكرتونة، وحجم العبوات الداخلية ولغة الملصق وأي شهادات تشترطها سوقك.</p></article>
+<article><b>03</b><h3 data-en="Freight and arrival">الشحن والوصول</h3><p data-en="Provide your destination port and preferred arrival date. Confirm freight terms and cold-chain requirements before ordering.">حدّد الميناء وموعد الوصول المطلوب. راجع شروط الشحن ودرجة حرارة النقل قبل تأكيد الطلب.</p></article>
+</div></div></section>
+<section class="wrap orderLayout" id="request">
+<div><div class="eyebrow"><i></i><span data-en="Request for quotation">طلب تسعير</span></div>
+<h2 data-en="Your export inquiry">طلب التصدير</h2>
+<p data-en="Prepare a brief for the sales team. You can copy it or save a file. Nothing is sent automatically.">جهّز ملخصًا لفريق المبيعات، وانسخه أو احفظه كملف. لن تُرسَل بياناتك تلقائيًا.</p>
+<a class="textLink" href="#produce" data-en="+ Add another product">+ أضف محصولًا</a>
+</div>
+<form id="order">
+<span id="added" class="sr-only" role="status"></span><div id="lines"></div>
+<a href="#produce" id="empty" data-en="Choose a product and quantity to start">اختر المحصول والكمية للبدء</a>
+<div id="total"><span data-en="Total weight">إجمالي الوزن</span><strong id="requestTotal" aria-live="polite"></strong></div>
+<div class="fields">
+<label><span data-en="Company">اسم الشركة</span><input id="company" required maxlength="100" autocomplete="organization"></label>
+<label><span data-en="Business email">البريد الإلكتروني</span><input type="email" id="mail" required autocomplete="email" dir="ltr"></label>
+<label><span data-en="Destination country">بلد الوصول</span><input id="country" required autocomplete="country-name"></label>
+<label><span data-en="Port or city">الميناء أو المدينة</span><input id="port" required></label>
+<label><span data-en="Preferred arrival date (optional)">موعد الوصول المطلوب (اختياري)</span><input type="date" id="when"></label>
+<label class="full"><span data-en="Packing, grade and special requirements (optional)">التعبئة والدرجة وأي متطلبات خاصة (اختياري)</span><textarea id="packing" rows="3" maxlength="1500"></textarea></label>
+</div>
+<p role="alert" id="produceWarning" hidden data-en="Add a product first.">أضف محصولًا أولًا.</p>
+<button class="button" type="submit" data-en="Prepare quotation request">تجهيز طلب عرض السعر</button>
+<div id="result" hidden><textarea id="draft" readonly rows="10" aria-label="ملخص الطلب"></textarea><div class="utilities"><button id="copy" type="button" data-en="Copy">نسخ الطلب</button><button id="download" type="button" data-en="Save file">حفظ الملف</button><a id="send" hidden data-en="Email sales">مراسلة المبيعات</a></div></div>
+</form>
+</section>
+<section class="wrap faq" id="faq">
+<h2 data-en="Common questions">أسئلة شائعة</h2>
+<details><summary data-en="Can I request both products together?">هل يمكن طلب المحصولين معًا؟</summary><p data-en="Yes. Add both to the same inquiry. Whether they can travel together depends on the packing and temperature required for each crop.">نعم، يمكنك إضافتهما للطلب نفسه. أما إمكانية الشحن معًا فتعتمد على التعبئة ودرجة الحرارة المناسبة لكل محصول.</p></details>
+<details><summary data-en="What is the minimum order?">ما الحد الأدنى للطلب؟</summary><p data-en="Enter the quantity you need. Minimum volumes and pricing are confirmed according to the crop, season and destination.">اكتب الكمية التي تحتاجها. يتحدد الحد الأدنى والسعر حسب المحصول والموسم والوجهة.</p></details>
+<details><summary data-en="Does the request confirm a shipment?">هل تجهيز الطلب يؤكد الشحنة؟</summary><p data-en="No. It is an inquiry. Availability, certificates, freight terms and the final quote require confirmation with the exporter.">لا، الطلب للاستفسار عن السعر. يلزم تأكيد التوافر والشهادات وشروط الشحن والسعر النهائي مع المصدّر.</p></details>
+</section>
+</main>
+<dialog id="detail"><button id="close" aria-label="إغلاق">×</button><div id="details"></div>
+<form id="add"><label><span data-en="Requested format">الحالة المطلوبة</span><select id="mode"></select></label>
+<label><span data-en="Requested quantity (kg)">الكمية المطلوبة بالكيلوغرام</span><input type="number" id="amount" required min="1" max="10000000" step="1" inputmode="numeric"></label>
+<div class="qtyOptions"><button type="button" data-kg="500">500 kg</button><button type="button" data-kg="1000">1,000 kg</button><button type="button" data-kg="5000">5,000 kg</button></div><button class="button" type="submit" data-en="Add to inquiry">أضف للطلب</button></form></dialog>
+<footer><div class="wrap"><strong>أراضينا · ARADINA</strong><span data-en="Agricultural exports · Egypt">صادرات زراعية · مصر</span><a href="#top" data-en="Back to top ↑">أعلى الصفحة ↑</a></div></footer>
+<script src="engine/viewer.js"></script>
+<script src="aradina.js"></script>
+<script src="generated/scene.js" defer></script>
+</body></html>
